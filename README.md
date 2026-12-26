@@ -1,6 +1,6 @@
 # Python Playwright + REST API QA Automation Framework
 
-![QA Automation Smoke Tests](https://github.com/<YOUR_GITHUB_USERNAME>/python-playwright-api-qa/actions/workflows/smoke_test.yml/badge.svg)
+![QA Automation Smoke Tests](https://github.com/srinisr84-del/python-playwright-api-qa/actions/workflows/smoke_test.yml/badge.svg)
 
 Clean-room Python test automation demo covering **headless UI E2E tests (Playwright + Page Object Model)**, **REST API smoke checks (Requests + Pytest)**, and **automated GitHub Actions CI reporting**.
 
