@@ -1,4 +1,4 @@
-# Author: [Principal Legal Name] (Independent Individual — India)
+# Author: Srinivasa Raja (Independent Individual — India)
 # Created: 2026-12-26 | Status: Clean-Room Fresh Build (Personal Fedora Laptop)
 # IP Declaration: Zero prior-employer code, client data, or proprietary assets used.
 # License: MIT
